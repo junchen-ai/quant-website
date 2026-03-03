@@ -1,0 +1,152 @@
+{
+  "603993": {
+    "code": "603993",
+    "fund_flow_3d_main": -972067440.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -972067440.0
+      }
+    ]
+  },
+  "603185": {
+    "code": "603185",
+    "fund_flow_3d_main": -51296946.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -51296946.0
+      }
+    ]
+  },
+  "002460": {
+    "code": "002460",
+    "fund_flow_3d_main": -789100416.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -789100416.0
+      }
+    ]
+  },
+  "601155": {
+    "code": "601155",
+    "fund_flow_3d_main": -28861337.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -28861337.0
+      }
+    ]
+  },
+  "600729": {
+    "code": "600729",
+    "fund_flow_3d_main": -8671607.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -8671607.0
+      }
+    ]
+  },
+  "301171": {
+    "code": "301171",
+    "fund_flow_3d_main": -385011003.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -385011003.0
+      }
+    ]
+  },
+  "300627": {
+    "code": "300627",
+    "fund_flow_3d_main": -103621315.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -103621315.0
+      }
+    ]
+  },
+  "301035": {
+    "code": "301035",
+    "fund_flow_3d_main": -16169388.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -16169388.0
+      }
+    ]
+  },
+  "300308": {
+    "code": "300308",
+    "fund_flow_3d_main": -697318912.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -697318912.0
+      }
+    ]
+  },
+  "300352": {
+    "code": "300352",
+    "fund_flow_3d_main": -64143672.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -64143672.0
+      }
+    ]
+  },
+  "688213": {
+    "code": "688213",
+    "fund_flow_3d_main": -45498850.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -45498850.0
+      }
+    ]
+  },
+  "688120": {
+    "code": "688120",
+    "fund_flow_3d_main": -173332474.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -173332474.0
+      }
+    ]
+  },
+  "688615": {
+    "code": "688615",
+    "fund_flow_3d_main": -79416021.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -79416021.0
+      }
+    ]
+  },
+  "688498": {
+    "code": "688498",
+    "fund_flow_3d_main": -238494896.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -238494896.0
+      }
+    ]
+  },
+  "688041": {
+    "code": "688041",
+    "fund_flow_3d_main": -1015714000.0,
+    "fund_flow_3d_detail": [
+      {
+        "date": "2026-03-03",
+        "main_net_inflow": -1015714000.0
+      }
+    ]
+  }
+}

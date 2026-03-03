@@ -1,0 +1,25 @@
+{
+  "market_date": "2026-03-03",
+  "indices": [
+    {
+      "name": "上证指数",
+      "price": 4122.68,
+      "pct": -1.43,
+      "turnover": 1425790202336.2
+    }
+  ],
+  "turnover_total": 3157569768376.5703,
+  "advancers": 643,
+  "decliners": 4807,
+  "flats": 22,
+  "breadth": 0.11798165137614679,
+  "limit_up_count": 82,
+  "max_consecutive_limit_up": 3,
+  "main_line": {
+    "industry": "燃气Ⅱ",
+    "limit_up_count": 23,
+    "max_consecutive_in_industry": 3
+  },
+  "mood_score_0_100": 37.7,
+  "sentiment_cycle": "分歧"
+}
